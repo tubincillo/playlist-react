@@ -1,0 +1,17 @@
+.contenedor-principal {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start; /* Alinea los contenedores al inicio verticalmente */
+  height: 100vh; /* Asegura que ocupe toda la altura de la ventana */
+}
+
+.contenedor-izquierda,
+.contenedor-derecha {
+  display: flex;
+  flex-direction: column; /* Asegura que los elementos internos se apilen verticalmente */
+  justify-content: flex-start;
+  width: 45%; /* Ajusta el ancho según sea necesario */
+  overflow-y: auto; /* Permite desplazamiento si el contenido excede la altura */
+  height: 100%; /* Asegura que los contenedores ocupen toda la altura */
+  border: 1px solid #ccc; /* Opcional: para visualizar los bordes */
+}
